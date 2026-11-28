@@ -1,0 +1,24 @@
+{
+  "name": "@luptrix/core",
+  "version": "0.1.0",
+  "description": "Deterministic Solana SPL / Token-2022 forensic primitives, Base58 target normalization, content-addressed evidence modeling, and entity graph builders.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.4"
+  }
+}
