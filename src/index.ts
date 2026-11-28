@@ -3,3 +3,4 @@ export * from "./blockchain/solana-program";
 export * from "./evidence/builder";
 export * from "./graph/builder";
 export * from "./validation/inputs";
+export * from "./blockchain/known-programs";
