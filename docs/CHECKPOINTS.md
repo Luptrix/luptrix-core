@@ -16,3 +16,4 @@ Automated determinism & schema verification runs executed by `luptrix-ops[bot]`.
 - `2026-11-29T12:19:29.451Z` · Verified Base58, SPL/Token-2022 & graph invariants (`v1.0.15`)
 - `2026-11-29T13:19:33.684Z` · Verified Base58, SPL/Token-2022 & graph invariants (`v1.0.16`)
 - `2026-11-29T14:08:42.153Z` · Verified Base58, SPL/Token-2022 & graph invariants (`v1.0.17`)
+- `2026-11-29T15:05:49.064Z` · Verified Base58, SPL/Token-2022 & graph invariants (`v1.0.18`)
