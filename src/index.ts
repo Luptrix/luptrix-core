@@ -5,3 +5,4 @@ export * from "./graph/builder";
 export * from "./validation/inputs";
 export * from "./blockchain/known-programs";
 export * from "./scoring/concentration";
+export * from "./blockchain/cex-hotwallets";
